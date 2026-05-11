@@ -1,0 +1,141 @@
+/* **************general************************************/
+body{
+    margin: 0;
+    padding-top: 5em;
+    color: black;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+button{
+    background-color: rgb(230, 0, 35);
+    color: white;
+    border: none;
+    padding: .9em;
+    font-size: 1rem;
+    border-radius: 1em;
+}
+img{
+    display: block;
+}
+
+.container{
+    width: 95vw;
+    margin: 0 auto;
+    max-width: 1140px;
+}
+
+section{
+    padding-bottom: 2em;
+}
+h1{
+    font-size: 3rem;
+}
+/* **************general************************************/
+
+/* **************header************************************/
+header{
+    padding: 1em 1em 0;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 10000000;
+    display: flex;
+    align-items: center;
+    height: 3em;
+    justify-content: space-between;
+    background-color: white;
+}
+
+.header-left{
+    display: flex;
+    width: 11em;
+    justify-content: space-between;
+    margin-right: 2em;
+    align-items: center;
+    flex-shrink: none;
+}
+header img{
+    width: 100px;
+    object-fit: contain;
+}
+
+.search-bar input{
+    border: none;
+    background-color: rgb(229, 229, 224);
+    font-size: 1rem;
+    padding: 1em; 
+    border-radius: .5em;
+    min-width: 400px;
+    
+}
+
+input::placeholder{
+    padding-left: 1em;
+}
+
+.search-bar{
+    margin-right: 2em;
+}
+
+.header-right{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 30em;
+    gap: 2em;
+    flex-shrink: none;
+}
+
+.links{
+    display: flex;
+    flex: 2;
+    justify-content: space-between;
+    vertical-align: middle;
+    
+}
+
+.sign-up-button{
+    color: black;
+    background-color: rgb(229, 229, 224);
+    margin-left: .5em;
+
+}
+/* **************header************************************/
+
+
+/* **************hero************************************/
+.hero{
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+}
+
+.hero-main{
+    width: 45%;
+}
+
+.hero-sub{
+    width: 45%;
+}
+
+.hero-sub img{
+    width: 100%;
+}
+
+.account-button{
+    color: black;
+    background-color: rgb(229, 229, 224);
+}
+/* **************hero************************************/
+
+
+
